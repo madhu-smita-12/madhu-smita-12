@@ -1,4 +1,4 @@
-## Hi there 👋
+
 # Hi, I'm Madhusmita 👋
 
 **B.Tech CSE (AI & ML) Student | Aspiring Software Developer**
