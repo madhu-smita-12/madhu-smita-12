@@ -1,17 +1,5 @@
 # Hey! I'm Madhusmita Dey 👩‍💻
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Turning+Curiosity+Into+Code;Learning+%7C+Building+%7C+Improving;Exploring+Software+Development;Growing+One+Commit+At+A+Time!" />
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/madhusmita-dey-80488a31b/">
-    <img src="https://img.shields.io/badge/Let's_Connect-LinkedIn-38BDF8?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:deymadhusmita666@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-Contact-38BDF8?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-</p>
 
 ---
 
@@ -80,18 +68,6 @@ Flask · OpenCV · TensorFlow · Keras · RoBERTa · spaCy · NLTK · LangChain
 
 
 
-### 📈 My GitHub Journey
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=madhu-smita-12&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhu-smita-12&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=madhu-smita-12&theme=tokyonight&hide_border=true" />
-</p>
-
----
 
 ### 🌐 Find Me Here
 
