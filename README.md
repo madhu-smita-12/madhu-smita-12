@@ -32,49 +32,53 @@ A few things about my journey:
 
 ---
 
-### 🧩 My Technology Corner
+## 🛠️ Technologies & Tools
 
-**Languages I Work With**
-
+### 💻 Programming Languages
 <p>
   <img src="https://skillicons.dev/icons?i=python,c" />
 </p>
 
-**Web Technologies**
-
+### 🌐 Web Development
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite" />
 </p>
 
-**Database & Development Tools**
-
+### 🗄️ Database & Development Tools
 <p>
   <img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode" />
 </p>
 
-**AI & Natural Language Processing**
-
+### 🤖 AI & Machine Learning
 <p>
-  <img src="https://img.shields.io/badge/RoBERTa-Transformer-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/spaCy-NLP-09A3D5?style=flat-square" />
-  <img src="https://img.shields.io/badge/NLTK-Text_Processing-green?style=flat-square" />
-  <img src="https://img.shields.io/badge/LangChain-LLM_Applications-1C3C3C?style=flat-square" />
+  <img src="https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
+  <img src="https://img.shields.io/badge/RoBERTa-FFD21E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/NLTK-154F3C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" />
 </p>
 
 ---
 
-### 🚀 What I'm Exploring Right Now
+## 🌱 Currently Exploring
 
-| Area | My Focus |
-|---|---|
-| Python | Programming and problem-solving |
-| DSA | Building logical thinking |
-| Web Development | React and frontend development |
-| Databases | SQL and PostgreSQL |
-| AI & NLP | Understanding practical applications |
-| Software Development | Writing better and cleaner code |
+- 🐍 Strengthening Python programming and problem-solving.
+- 🧩 Learning Data Structures and Algorithms.
+- ⚛️ Improving React and JavaScript development skills.
+- 🎨 Exploring modern frontend development with Tailwind CSS.
+- 🗃️ Practising SQL and database management.
+- 🔧 Improving Git and GitHub workflow.
+- 💡 Understanding software development concepts and real-world applications.
+
+### 🔍 Technologies I've Explored
+
+Flask · OpenCV · TensorFlow · Keras · RoBERTa · spaCy · NLTK · LangChain
 
 ---
+
+
 
 ### 📈 My GitHub Journey
 
@@ -103,9 +107,6 @@ A few things about my journey:
 
 ---
 
-<p align="center">
-  <i>"Every expert was once a beginner. Keep learning and keep moving forward."</i>
-</p>
 
 <p align="center">
   Thanks for visiting my profile! 💙
